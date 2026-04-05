@@ -1,4 +1,6 @@
-## Hi there 👋
+Hi there! I’m Joshua, a Mexican software engineer with expertise on Cybersecurity, Telecommunications, and Search Engines. 
+
+Currently, I'm dedicated to contributing to open-source projects that align with my interest in democratizing technology and data protection. With a solid background in system design and various tech stacks, I’m excited to give back to the OSS community.
 
 <!--
 **JoshuaHRuz/JoshuaHRuz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
